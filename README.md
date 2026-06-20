@@ -31,7 +31,7 @@ This dashboard analyzes Meta ad campaign performance to identify audience engage
 ---
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
 
-- CSV file located in `/Dataset/` folder.
+- CSV file located in `/Data/` folder.
 
 ---
 
